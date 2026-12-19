@@ -27,6 +27,6 @@
     "open": "10:00",
     "close": "20:00"
   },
-  "openNote": null,
-  "closedNote": null
+  "closedNote": null,
+  "openNote": null
 }
