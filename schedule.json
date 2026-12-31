@@ -16,7 +16,7 @@
     "close": "20:00"
   },
   "4": {
-    "open": "10:00",
+    "open": "12:00",
     "close": "15:00"
   },
   "5": {
@@ -28,5 +28,5 @@
     "close": "20:00"
   },
   "closedNote": null,
-  "openNote": "Mimořádná otevírací doba: 31. 12. 10:00–15:00 · 1. 1. zavřeno"
+  "openNote": "Mimořádná otevírací doba: 31. 12. 12:00–15:00 · 1. 1. zavřeno"
 }
